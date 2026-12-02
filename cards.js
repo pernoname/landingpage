@@ -121,9 +121,9 @@ const CARDS = [
         order: 4,
         title: "Moneyveo (TỶ LỆ DUYỆT CAO)",
         //Link dinos
-        link: "https://go.dinos.click/click?a=75547&o=663",
+        // link: "https://go.dinos.click/click?a=75547&o=663",
         // Link adpvn
-        // link: "https://adpvn.co/s/N2vBr",
+        link: "https://adpvn.co/s/N2vBr",
         image: "./img/moneyveo.png",
         badge: "🔥SIÊU HOT",
         subs: [
