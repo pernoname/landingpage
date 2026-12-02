@@ -196,21 +196,21 @@ const CARDS = [
             "🆗 HỖ TRỢ NỢ XẤU.",
         ]
     },
-    {
-        order: 10,
-        title: "VAYXANH",
-        link: "https://go.clickbuy.asia/click?a=75547&o=1454",
-        image: "./img/vayxanh.png",
-        badge: "",
-        subs: [
-            "✅ ƯU TIÊN (APP MỚI DUYỆT NHANH).",
-            "💰 Vay đầu tiên 500K - 15 triệu.",
-            "🪪 Chỉ cần CCCD là có thể vay.",
-            "🧑 Tuổi 18 - 65.",
-            "⚡ Tỉ lệ duyệt 99%.",
-            "🆗 HỖ TRỢ NỢ XẤU.",
-        ]
-    },
+    // {
+    //     order: 10,
+    //     title: "VAYXANH",
+    //     link: "https://go.clickbuy.asia/click?a=75547&o=1454",
+    //     image: "./img/vayxanh.png",
+    //     badge: "",
+    //     subs: [
+    //         "✅ ƯU TIÊN (APP MỚI DUYỆT NHANH).",
+    //         "💰 Vay đầu tiên 500K - 15 triệu.",
+    //         "🪪 Chỉ cần CCCD là có thể vay.",
+    //         "🧑 Tuổi 18 - 65.",
+    //         "⚡ Tỉ lệ duyệt 99%.",
+    //         "🆗 HỖ TRỢ NỢ XẤU.",
+    //     ]
+    // },
 ];
 
 // ============================================================
