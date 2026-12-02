@@ -117,24 +117,24 @@ const CARDS = [
             "🆗 HỖ TRỢ NỢ XẤU.",
         ]
     },
-    {
-        order: 4,
-        title: "Moneyveo (TỶ LỆ DUYỆT CAO)",
-        //Link dinos
-        // link: "https://go.dinos.click/click?a=75547&o=663",
-        // Link adpvn
-        link: "https://adpvn.co/s/N2vBr",
-        image: "./img/moneyveo.png",
-        badge: "🔥SIÊU HOT",
-        subs: [
-            "🎁 Lãi suất 0% khoản vay đầu.",
-            "⚡ Vay đầu tiên 5 - 10 triệu trong 5 phút.",
-            "🪪 Chỉ cần CCCD là có thể vay.",
-            "🧑 Tuổi 18 - 60.",
-            "🆕 App mới dễ duyệt ae nên thử.",
-            "🆗 HỖ TRỢ NỢ XẤU."
-        ]
-    },
+    // {
+    //     order: 4,
+    //     title: "Moneyveo (TỶ LỆ DUYỆT CAO)",
+    //     //Link dinos
+    //     link: "https://go.dinos.click/click?a=75547&o=663",
+    //     // Link adpvn
+    //     // link: "https://adpvn.co/s/N2vBr",
+    //     image: "./img/moneyveo.png",
+    //     badge: "🔥SIÊU HOT",
+    //     subs: [
+    //         "🎁 Lãi suất 0% khoản vay đầu.",
+    //         "⚡ Vay đầu tiên 5 - 10 triệu trong 5 phút.",
+    //         "🪪 Chỉ cần CCCD là có thể vay.",
+    //         "🧑 Tuổi 18 - 60.",
+    //         "🆕 App mới dễ duyệt ae nên thử.",
+    //         "🆗 HỖ TRỢ NỢ XẤU."
+    //     ]
+    // },
     {
         order: 3,
         title: "VAYVND (TỈ LỆ DUYỆT CAO)",
