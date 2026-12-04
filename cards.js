@@ -168,20 +168,21 @@ const CARDS = [
             "⚡ Tỉ lệ duyệt 99%."
         ]
     },
-    // {
-    //     order: 2,
-    //     title: "MoneyCat (TỶ LỆ DUYỆT CAO)",
-    //     link: "https://go.dinos.click/click?a=75547&o=762",
-    //     image: "./img/moneycat.png",
-    //     badge: "🔥SIÊU HOT",
-    //     subs: [
-    //         "💰 Vay đầu tiên 500K - 10 triệu.",
-    //         "🪪 Chỉ cần CCCD là có thể vay.",
-    //         "🧑 Tuổi 22 - 60.",
-    //         "⚡ Tỉ lệ duyệt 99%.",
-    //         "🆗 HỖ TRỢ NỢ XẤU.",
-    //     ]
-    // },
+    {
+        order: 2,
+        title: "MoneyCat (TỶ LỆ DUYỆT CAO)",
+        // link: "https://go.dinos.click/click?a=75547&o=762",
+        link: "https://tracking.mobivision.vn/click?a=1345&o=719",
+        image: "./img/moneycat.png",
+        badge: "🔥SIÊU HOT",
+        subs: [
+            "💰 Vay đầu tiên 500K - 10 triệu.",
+            "🪪 Chỉ cần CCCD là có thể vay.",
+            "🧑 Tuổi 22 - 60.",
+            "⚡ Tỉ lệ duyệt 99%.",
+            "🆗 HỖ TRỢ NỢ XẤU.",
+        ]
+    },
     {
         order: 9,
         title: "Dong247 (NGƯỜI MỚI XÉT DUYỆT NHANH)",
