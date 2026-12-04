@@ -19,7 +19,7 @@
 
 const CARDS = [
     {
-        order: 7,
+        order: 6,
         title: "Creditnice",
         link: "https://go.dinos.click/click?a=75547&o=990",
         image: "./img/creditnice.png",
@@ -36,7 +36,7 @@ const CARDS = [
         ]
     },
     {
-        order: 6,
+        order: 5,
         title: "Finpug (APP MỚI CHẠY KPI NÊN RẤT DỄ DUYỆT)",
         //Link dinos
         link: "https://ads.clickbuy.asia/click?a=75547&o=1257",
@@ -103,7 +103,7 @@ const CARDS = [
         ]
     },
     {
-        order: 5,
+        order: 4,
         title: "LetoCredit (CHỈ CẦN ĐIỀN THÔNG TIN RỒI CHỜ NHẬN TIỀN)",
         link: "https://go.clickbuy.asia/click?a=75547&o=1435",
         image: "./img/letocredit.png",
@@ -155,11 +155,11 @@ const CARDS = [
         ]
     },
     {
-        order: 4,
+        order: 8,
         title: "TINVAY (APP HOT TỶ LỆ DUYỆT CAO)",
         link: "https://shorten.asia/HAnPhX3g",
         image: "./img/tinvay1.png",
-        badge: "🔥 HOT",
+        badge: "",
         subs: [
             "✅ ƯU TIÊN (APP MỚI DUYỆT NHANH).",
             "💰 Vay đầu tiên 1 - 25 triệu.",
