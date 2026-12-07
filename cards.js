@@ -36,14 +36,14 @@ const CARDS = [
         ]
     },
     {
-        order: 5,
+        order: 2,
         title: "Finpug (APP MỚI CHẠY KPI NÊN RẤT DỄ DUYỆT)",
         //Link dinos
         link: "https://ads.clickbuy.asia/click?a=75547&o=1257",
         // Link adpvn
         // link: "https://adpvn.co/s/VdaJ5",
         image: "./img/finpug.png",
-        badge: "🔥HOT",
+        badge: "🔥SIÊU HOT",
         subs: [
             "✅ APP trung gian (RẤT HIỀN)",
             "💰 Hạn mức: 250K - 20 triệu",
@@ -143,7 +143,7 @@ const CARDS = [
         // Link adpvn (v2)
         // link: "https://adpvn.co/s/Vw19Y",
         image: "./img/vayvnd.png",
-        badge: "🔥SIÊU HOT",
+        badge: "🔥HOT",
         subs: [
             "💸 Giải ngân luôn, khỏi phải đợi.",
             "🎁 Lãi suất 0% khoản vay đầu.",
@@ -168,21 +168,21 @@ const CARDS = [
     //         "⚡ Tỉ lệ duyệt 99%."
     //     ]
     // },
-    {
-        order: 2,
-        title: "MoneyCat (TỶ LỆ DUYỆT CAO)",
-        // link: "https://go.dinos.click/click?a=75547&o=762",
-        link: "https://tracking.mobivision.vn/click?a=1345&o=719",
-        image: "./img/moneycat.png",
-        badge: "🔥SIÊU HOT",
-        subs: [
-            "💰 Vay đầu tiên 500K - 10 triệu.",
-            "🪪 Chỉ cần CCCD là có thể vay.",
-            "🧑 Tuổi 22 - 60.",
-            "⚡ Tỉ lệ duyệt 99%.",
-            "🆗 HỖ TRỢ NỢ XẤU.",
-        ]
-    },
+    // {
+    //     order: 2,
+    //     title: "MoneyCat (TỶ LỆ DUYỆT CAO)",
+    //     // link: "https://go.dinos.click/click?a=75547&o=762",
+    //     link: "https://tracking.mobivision.vn/click?a=1345&o=719",
+    //     image: "./img/moneycat.png",
+    //     badge: "🔥SIÊU HOT",
+    //     subs: [
+    //         "💰 Vay đầu tiên 500K - 10 triệu.",
+    //         "🪪 Chỉ cần CCCD là có thể vay.",
+    //         "🧑 Tuổi 22 - 60.",
+    //         "⚡ Tỉ lệ duyệt 99%.",
+    //         "🆗 HỖ TRỢ NỢ XẤU.",
+    //     ]
+    // },
     {
         order: 9,
         title: "Dong247 (NGƯỜI MỚI XÉT DUYỆT NHANH)",
