@@ -39,9 +39,9 @@ const CARDS = [
         order: 2,
         title: "Finpug (APP MỚI CHẠY KPI NÊN RẤT DỄ DUYỆT)",
         //Link dinos
-        link: "https://ads.clickbuy.asia/click?a=75547&o=1257",
+        // link: "https://ads.clickbuy.asia/click?a=75547&o=1257",
         // Link adpvn
-        // link: "https://adpvn.co/s/VdaJ5",
+        link: "https://tracking.mobivision.vn/click?a=1345&o=755",
         image: "./img/finpug.png",
         badge: "🔥SIÊU HOT",
         subs: [
@@ -88,9 +88,9 @@ const CARDS = [
         order: 1,
         title: "Vaymeo (TỶ LỆ DUYỆT CAO NHẤT)",
         // Link dinos
-        link: "https://go.dinos.click/click?a=75547&o=1185",
+        // link: "https://go.dinos.click/click?a=75547&o=1185",
         // Link adpvn
-        // link: "https://adpvn.co/s/Ngpn5",
+        link: "https://tracking.mobivision.vn/click?a=1345&o=842",
         image: "./img/vaymeo.png",
         badge: "🔥SIÊU HOT",
         subs: [
