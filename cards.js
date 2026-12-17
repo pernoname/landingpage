@@ -21,7 +21,8 @@ const CARDS = [
     {
         order: 6,
         title: "Creditnice",
-        link: "https://go.dinos.click/click?a=75547&o=990",
+        // link: "https://go.dinos.click/click?a=75547&o=990",
+        link: "https://tracking.mobivision.vn/click?a=1345&o=101",
         image: "./img/creditnice.png",
         badge: "",
         subs: [
@@ -105,7 +106,8 @@ const CARDS = [
     {
         order: 4,
         title: "LetoCredit (CHỈ CẦN ĐIỀN THÔNG TIN RỒI CHỜ NHẬN TIỀN)",
-        link: "https://go.clickbuy.asia/click?a=75547&o=1435",
+        // link: "https://go.clickbuy.asia/click?a=75547&o=1435",
+        link: "https://tracking.mobivision.vn/click?a=1345&o=843",
         image: "./img/letocredit.png",
         badge: "🔥HOT",
         subs: [
