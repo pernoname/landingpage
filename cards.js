@@ -59,7 +59,8 @@ const CARDS = [
     {
         order: 7,
         title: "Crezu",
-        link: "https://go.dinos.click/click?a=75547&o=125",
+        // link: "https://go.dinos.click/click?a=75547&o=125",
+        link: "https://tracking.mobivision.vn/click?a=1345&o=65",
         image: "./img/crezu.png",
         badge: "",
         subs: [
@@ -188,7 +189,8 @@ const CARDS = [
     {
         order: 9,
         title: "Dong247 (NGƯỜI MỚI XÉT DUYỆT NHANH)",
-        link: "https://go.dinos.click/click?a=75547&o=302",
+        // link: "https://go.dinos.click/click?a=75547&o=302",
+        link: "https://tracking.mobivision.vn/click?a=1345&o=577",
         image: "./img/dong247.png",
         badge: "",
         subs: [
