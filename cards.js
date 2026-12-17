@@ -138,25 +138,25 @@ const CARDS = [
     //         "🆗 HỖ TRỢ NỢ XẤU."
     //     ]
     // },
-    {
-        order: 3,
-        title: "VAYVND (TỈ LỆ DUYỆT CAO)",
-        // Link dinos (v1)
-        link: "https://go.dinos.click/click?a=75547&o=927",
-        // Link adpvn (v2)
-        // link: "https://adpvn.co/s/Vw19Y",
-        image: "./img/vayvnd.png",
-        badge: "🔥HOT",
-        subs: [
-            "💸 Giải ngân luôn, khỏi phải đợi.",
-            "🎁 Lãi suất 0% khoản vay đầu.",
-            "💰 Vay đầu tiên 1 - 10 triệu.",
-            "🪪 Chỉ cần CCCD là có thể vay.",
-            "🧑 Tuổi 22 - 60.",
-            "⚡ Duyệt sau 5 phút, tỉ lệ 99%.",
-            "🆗 HỖ TRỢ NỢ XẤU.",
-        ]
-    },
+    // {
+    //     order: 3,
+    //     title: "VAYVND (TỈ LỆ DUYỆT CAO)",
+    //     // Link dinos (v1)
+    //     link: "https://go.dinos.click/click?a=75547&o=927",
+    //     // Link adpvn (v2)
+    //     // link: "https://adpvn.co/s/Vw19Y",
+    //     image: "./img/vayvnd.png",
+    //     badge: "🔥HOT",
+    //     subs: [
+    //         "💸 Giải ngân luôn, khỏi phải đợi.",
+    //         "🎁 Lãi suất 0% khoản vay đầu.",
+    //         "💰 Vay đầu tiên 1 - 10 triệu.",
+    //         "🪪 Chỉ cần CCCD là có thể vay.",
+    //         "🧑 Tuổi 22 - 60.",
+    //         "⚡ Duyệt sau 5 phút, tỉ lệ 99%.",
+    //         "🆗 HỖ TRỢ NỢ XẤU.",
+    //     ]
+    // },
     // {
     //     order: 8,
     //     title: "TINVAY (APP HOT TỶ LỆ DUYỆT CAO)",
